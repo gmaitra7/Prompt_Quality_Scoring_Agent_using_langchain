@@ -1,0 +1,17 @@
+[
+  {
+    "prompt": "Write a blog about AI."
+  },
+  {
+    "prompt": "You are a travel expert. Create a 5-day itinerary for Japan for budget travelers in table format."
+  },
+  {
+    "prompt": "Summarize this article."
+  },
+  {
+    "prompt": "You are a marketing strategist. Generate 10 Instagram captions for a skincare brand targeting Gen Z. Keep captions under 20 words."
+  },
+  {
+    "prompt": "Explain quantum physics."
+  }
+]
